@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Rely on Omarchy for styling and error handling
-source "$OMARCHY_INSTALL/helpers/all.sh"
+# Rely on SigmaOS for styling and error handling
+source "$SIGMAOS_INSTALL/helpers/all.sh"
 
 # Install prerequisites
 command -v iwctl >/dev/null || sudo pacman -Sy --noconfirm iw
@@ -133,12 +133,12 @@ user_form() {
   email_address=$(gum input --placeholder "Used for git authentication (hit return to skip)" --prompt.foreground="#845DF9" --prompt "Email address> ")
 
   while true; do
-    hostname=$(gum input --placeholder "Alphanumeric without spaces (or return for 'omarchy')" --prompt.foreground="#845DF9" --prompt "Hostname> ")
+    hostname=$(gum input --placeholder "Alphanumeric without spaces (or return for 'sigmaos')" --prompt.foreground="#845DF9" --prompt "Hostname> ")
 
     if [[ "$hostname" =~ ^[A-Za-z_][A-Za-z0-9_-]*\$?$ ]]; then
       break
     elif [[ -z $hostname ]]; then
-      hostname="omarchy"
+      hostname="sigmaos"
       break
     else
       notice "Hostname must be alphanumeric using dashes or underscores but no spaces" 1
@@ -197,7 +197,7 @@ get_disk_info() {
 }
 
 disk_form() {
-  step "Let's select where to install Omarchy..."
+  step "Let's select where to install SigmaOS..."
 
   # Don't offer the install media as an option (Arch ISO mounts it here)
   local exclude_disk
@@ -241,7 +241,7 @@ done
 clear
 
 # Save user full name and email address, so the autostart can
-# set them as OMARCHY_USER_NAME and OMARCHY_USER_EMAIL
+# set them as SIGMAOS_USER_NAME and SIGMAOS_USER_EMAIL
 echo "$full_name" >user_full_name.txt
 echo "$email_address" >user_email_address.txt
 
@@ -371,7 +371,7 @@ cat <<-_EOF_ >user_configuration.json
     "mirror_config": {
         "custom_repositories": [],
         "custom_servers": [
-            {"url": "https://mirror.omarchy.org/\$repo/os/\$arch"},
+            {"url": "https://mirror.sigmaos.org/\$repo/os/\$arch"},
             {"url": "https://mirror.rackspace.com/archlinux/\$repo/os/\$arch"},
             {"url": "https://geo.mirror.pkgbuild.com/\$repo/os/\$arch"}
         ],
