@@ -33,6 +33,9 @@ Inspired by: Debian debconf
   conventions where applicable — maintainer-script ordering
   (preinst/postinst/prerm/postrm), conffile handling,
   menu/doc registration, and clean upgrade/downgrade paths.
+- debconf family: follow the debconf database layout
+  (`/var/cache/debconf`), template/question/choice types,
+  and preseed (`d-i`/`preseed/late_command`) semantics.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
