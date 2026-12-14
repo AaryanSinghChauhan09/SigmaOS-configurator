@@ -33,3 +33,6 @@ jobs:
 
       - name: tools-sigmaos.sh syntax check
         run: bash -n tools-sigmaos.sh || true
+
+      - name: Smoke tests
+        run: bash tests/smoke.sh
