@@ -1,7 +1,18 @@
 #!/bin/bash
 
+case "${1:-}" in
+  -h|--help) echo "usage: configurator (run by the SigmaOS installer; requires SIGMAOS_INSTALL)"; exit 0 ;;
+  "") ;;
+  *) echo "usage: configurator" >&2; exit 2 ;;
+esac
+
+if [[ -z "${SIGMAOS_INSTALL:-}" || ! -f "${SIGMAOS_INSTALL}/helpers/all.sh" ]]; then
+  echo "error: SIGMAOS_INSTALL must point at the SigmaOS install tree (helpers/all.sh not found)" >&2
+  exit 1
+fi
+
 # Rely on SigmaOS for styling and error handling
-source "$SIGMAOS_INSTALL/helpers/all.sh"
+source "${SIGMAOS_INSTALL}/helpers/all.sh"
 
 # Install prerequisites
 command -v iwctl >/dev/null || sudo pacman -Sy --noconfirm iw
