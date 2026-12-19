@@ -1,6 +1,6 @@
 ---
 name: sigmaos-configurator-maintenance
-description: Maintain SigmaOS-configurator (sigmaos): Maintain SigmaOS-configurator implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-configurator (sigmaos): Maintain SigmaOS-configurator implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-configurator Maintenance & Parity Skill
