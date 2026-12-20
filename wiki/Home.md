@@ -1,6 +1,6 @@
 # SigmaOS-configurator
 
-SigmaOS -configurator component.
+This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project.
 
 ## Overview
 
