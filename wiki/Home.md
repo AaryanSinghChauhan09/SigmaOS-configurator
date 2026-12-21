@@ -4,7 +4,7 @@ This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauha
 
 ## Overview
 
-`SigmaOS-configurator` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-configurator` — This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
