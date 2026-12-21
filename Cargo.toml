@@ -3,7 +3,7 @@ name = "sigmaos-configurator"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-configurator"
+description = "This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project"
 [[bin]]
 name = "sigmaos-configurator"
 path = "src/main.rs"
