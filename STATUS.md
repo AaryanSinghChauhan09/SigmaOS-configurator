@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** declarative system configurator
+- **Description:** This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `configurator` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
