@@ -2,7 +2,7 @@
 
 - **Description:** This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-system`
