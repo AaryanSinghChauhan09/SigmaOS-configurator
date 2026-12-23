@@ -1,5 +1,5 @@
 [component]
-name = "configurator"
+name = "SigmaOS-configurator"
 description = "First-boot system configurator for SigmaOS ISO installs — interactive installer script (network, timezone, locale) run by sigmaos-install"
 id = "sigmaos-configurator"
 kind = "component"
