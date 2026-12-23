@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-configurator
-- **Description:** This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project
-- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~122 LOC
-- **Language:** rust · **Maturity:** Implemented
+- **Description:** First-boot system configurator for SigmaOS ISO installs — interactive installer script (network, timezone, locale) run by sigmaos-install
+- **Implementation:** 2 shell script(s), ~122 LOC
+- **Language:** shell · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -26,6 +26,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## What's next
 
 - **Declared maturity:** `Implemented`
+- **Test evidence:** GitHub Actions CI workflow present
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
